@@ -1,1 +1,1 @@
-console.log('สวัสดีชาวโลก');
+console.log('สวัสดีชาวโลก จากไฟล์ index.js');
