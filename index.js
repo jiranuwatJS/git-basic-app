@@ -1,1 +1,1 @@
-console.log('สวัสดี');
+console.log('สวัสดีชาวโลก');
